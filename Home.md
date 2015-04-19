@@ -1,4 +1,5 @@
-[Week Two](https://github.com/goodwinj14/jQueryMobile/wiki/Week-Two)Welcome to the jQuery Mobile Development wiki!
+Welcome to the jQuery Mobile Development wiki!
 
 # Syllabus 
 [Week One](https://github.com/goodwinj14/jQueryMobile/wiki/Week-One)
+[Week Two](https://github.com/goodwinj14/jQueryMobile/wiki/Week-Two)
