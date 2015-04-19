@@ -6,3 +6,5 @@ Welcome to the jQuery Mobile Development wiki!
 [Week Two](https://github.com/goodwinj14/jQueryMobile/wiki/Week-Two)
 
 [Week Three](https://github.com/goodwinj14/jQueryMobile/wiki/Week-Three)
+
+[Week Four](https://github.com/goodwinj14/jQueryMobile/wiki/Week-Four)
