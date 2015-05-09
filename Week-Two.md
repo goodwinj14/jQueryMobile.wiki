@@ -1,3 +1,3 @@
 # Week Two
 
-[jQuery Slides](https://docs.google.com/presentation/d/1c0fUbdTLqpvXQTs2R54R7tXCWr8bos7C3Km0udpUIcQ/edit?usp=sharing)
+[CSS Slides](https://drive.google.com/open?id=1_yJycLyB1K7-pxp2L8G2bTfzhXdJ8R7xk05rhTgariE&authuser=0)
