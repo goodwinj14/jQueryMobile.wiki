@@ -17,5 +17,6 @@ Welcome to the jQuery Mobile Development wiki!
 
 [Server Info](https://docs.google.com/document/d/1JJ5gEZy7VIBmQYep-2hePvdzo3pAZHnP_yxqTGCzKEc/edit?usp=sharing)
 
+[Survey](https://docs.google.com/forms/d/14WUyUthQACtTaVp7G4fLVMxf9n0sGdhlNNNA8grlF0M/viewform)
 
 
